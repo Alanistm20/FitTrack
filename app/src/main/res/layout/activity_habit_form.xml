@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#F9F8FF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Nuevo / Editar Hábito"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#2D2D2D"
+            android:layout_marginBottom="16dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Nombre -->
+        <EditText
+            android:id="@+id/etName"
+            android:hint="Nombre del hábito"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="12dp" />
+
+        <!-- type -->
+        <EditText
+            android:id="@+id/etType"
+            android:hint="Tipo (ej. WATER, EXERCISE...)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+        <!-- Meta -->
+        <EditText
+            android:id="@+id/etTarget"
+            android:hint="Meta (ej. 8.0)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Unidad -->
+        <EditText
+            android:id="@+id/etUnit"
+            android:hint="Unidad (ej. vasos, horas...)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Botón -->
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Guardar hábito"
+            android:textAllCaps="false"
+            android:backgroundTint="#7B68EE"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp" />
+
+    </LinearLayout>
+</ScrollView>
