@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title th:text="${titulo} ?: 'FitTrack'">FitTrack</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}"/>
+</head>
+<body>
+<header>
+    <h1>FitTrack</h1>
+    <nav>
+        <a th:href="@{/}">Inicio</a>
+        <a th:href="@{/habits}">Hábitos</a>
+        <a th:href="@{/logout}">Salir</a>
+    </nav>
+</header>
+
+<main>
+    <div th:if="${ok}" class="flash" th:text="${ok}"></div>
+
+    <!-- 🔹 Este fragmento servirá como “contenedor” -->
+    <section th:fragment="section">
+        <!-- Aquí se inyectará el contenido de cada vista -->
+        <p>Contenido por defecto (puede ser sobrescrito)</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 FitTrack</p>
+</footer>
+</body>
+</html>
